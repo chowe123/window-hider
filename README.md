@@ -2,6 +2,8 @@
 
 A small Windows tray app that hides chosen windows completely — no taskbar button, no Alt+Tab entry — with a single global hotkey, and brings them back with the next press.
 
+![Window Hider Settings window](docs/settings.png)
+
 - **Deliverable:** `dist\WindowHider.exe` (single file, no installer, no dependencies beyond the .NET Framework 4.x that ships with Windows 10/11)
 - **Default shortcut:** `Ctrl+Alt+H`
 - **Configuration:** `%APPDATA%\WindowHider\settings.xml` (created when you save settings)
@@ -149,6 +151,7 @@ src\                 Application source (C# 5, WinForms)
   TargetRule.cs / AppSettings.cs / SettingsStore.cs / HotkeySpec.cs / HotkeyManager.cs / StartupManager.cs
   AppIcon.cs / AssemblyInfo.cs / app.manifest
 assets\app.ico       Application and tray icon
+docs\settings.png    Screenshot used in this README
 dist\WindowHider.exe Built application (the file to run)
 tests\               Automated tests (TestProgram.cs, MuteHelper.cs) and end-to-end scripts
 tools\make-icon.ps1  Regenerates assets\app.ico
